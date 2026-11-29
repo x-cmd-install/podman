@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 33,411 · **Forks**: 3,489 · **Open issues**: 11,092 · **Contributors**: 983
+- **Stars**: 33,421 · **Forks**: 3,492 · **Open issues**: 11,093 · **Contributors**: 983
 
 ## Totals (cumulative)
 
-- **Releases**: 260 · **Merged PRs**: 13290 · **Open PRs**: 135 · **Closed issues**: 10208 · **Open issues**: 884 · **Commits**: 29046
+- **Releases**: 260 · **Merged PRs**: 13290 · **Open PRs**: 140 · **Closed issues**: 10208 · **Open issues**: 885 · **Commits**: 29046
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 9 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-30 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-01 | 22 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-03 | 27 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-08 | 47 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-10-30 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-08-31 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-02 | 22 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-04 | 27 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-09 | 47 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for podman lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:20:25Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:45:07Z._
