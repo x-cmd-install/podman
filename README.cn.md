@@ -14,15 +14,15 @@ x install podman
 
 ## 代码洞察
 
-合计: **2,028,587** 行代码（覆盖前 5 种语言、共 **7988** 个文件）。
+合计: **2,029,429** 行代码（覆盖前 5 种语言、共 **7994** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 1,694,886 | 311,222 | 210,032 | 7651 |
-| C | 180,383 | 78,302 | 16,031 | 16 |
-| AssemblyGAS | 83,902 | 3,310 | 6,412 | 184 |
+| Go | 1,695,696 | 311,376 | 210,118 | 7655 |
+| C | 180,386 | 78,303 | 16,031 | 16 |
+| AssemblyGAS | 83,910 | 3,313 | 6,415 | 184 |
 | Yaml | 29,471 | 138 | 582 | 45 |
-| Autoconf | 7,597 | 1,027 | 3,635 | 92 |
+| Autoconf | 7,633 | 1,037 | 3,660 | 94 |
 
 ## OpenSSF Scorecard 评分
 
@@ -43,27 +43,27 @@ x install podman
 ## 发布
 
 - **最新版本**: `v6.2.1` (2026-11-24)
-- **最近提交**: 2026-11-30
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 33,432 · **Fork**: 3,492 · **开放 issue**: 11,094 · **贡献者**: 984
+- **Star**: 33,437 · **Fork**: 3,493 · **开放 issue**: 11,098 · **贡献者**: 987
 
 ## 累计统计
 
-- **发布数**: 260 · **已合并 PR**: 13293 · **开放 PR**: 136 · **已关闭 issue**: 10210 · **开放 issue**: 884 · **提交数**: 29052
+- **发布数**: 260 · **已合并 PR**: 13304 · **开放 PR**: 128 · **已关闭 issue**: 10222 · **开放 issue**: 876 · **提交数**: 29077
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 22 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 27 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-10 | 47 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-01 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 22 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 27 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-11 | 47 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -79,25 +79,6 @@ x install podman
 | [podman-remote-static-linux_arm64.tar.gz](https://github.com/containers/podman/releases/download/v6.2.1/podman-remote-static-linux_arm64.tar.gz) | 21.2 MiB | `native/linux/arm64` |
 | [shasums](https://github.com/containers/podman/releases/download/v6.2.1/shasums) | 830 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/podman) 上共有 **456** 个发行版报告此项目。**24** 个 ✅ 已是最新上游版本，**290** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `5.8.10` | ⚠️ outdated |
-| Debian 14 | `5.8.10` | ⚠️ outdated |
-| Debian 13 | `5.4.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.7.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.9.3` | ⚠️ outdated |
-| Arch | `6.2.1` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `6.2.1` | ✅ latest |
-| Nix unstable | `6.1.4` | ⚠️ outdated |
-| Void | `6.1.4` | ⚠️ outdated |
-| Alpine edge | `6.1.4` | ⚠️ outdated |
-| openSUSE Tumbleweed | `6.2.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 podman 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `podman` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -107,4 +88,4 @@ podman 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:13:54Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:34:48Z._
