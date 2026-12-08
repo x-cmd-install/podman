@@ -14,15 +14,15 @@ x install podman
 
 ## Code insight
 
-Total: **2,031,069** lines of code across **8000** files in the top 5 languages.
+Total: **2,031,888** lines of code across **8004** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,697,325 | 311,869 | 210,339 | 7661 |
+| Go | 1,698,120 | 312,079 | 210,434 | 7665 |
 | C | 180,387 | 78,303 | 16,031 | 16 |
 | AssemblyGAS | 83,910 | 3,313 | 6,415 | 184 |
 | Yaml | 29,471 | 138 | 582 | 45 |
-| Autoconf | 7,645 | 1,037 | 3,663 | 94 |
+| Autoconf | 7,669 | 1,038 | 3,669 | 94 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v6.2.1` (2026-11-24)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-08
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 33,468 · **Forks**: 3,500 · **Open issues**: 11,106 · **Contributors**: 988
+- **Stars**: 33,482 · **Forks**: 3,507 · **Open issues**: 11,110 · **Contributors**: 989
 
 ## Totals (cumulative)
 
-- **Releases**: 260 · **Merged PRs**: 13318 · **Open PRs**: 105 · **Closed issues**: 10231 · **Open issues**: 875 · **Commits**: 29113
+- **Releases**: 260 · **Merged PRs**: 13327 · **Open PRs**: 102 · **Closed issues**: 10236 · **Open issues**: 874 · **Commits**: 29132
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 22 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 26 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-16 | 47 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-08 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 22 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-13 | 26 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-18 | 47 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for podman lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:06:31Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:57:15Z._
