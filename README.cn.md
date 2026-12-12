@@ -14,11 +14,11 @@ x install podman
 
 ## 代码洞察
 
-合计: **2,034,196** 行代码（覆盖前 5 种语言、共 **8013** 个文件）。
+合计: **2,034,438** 行代码（覆盖前 5 种语言、共 **8014** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 1,700,352 | 312,479 | 210,667 | 7674 |
+| Go | 1,700,594 | 312,670 | 210,709 | 7675 |
 | C | 180,387 | 78,303 | 16,031 | 16 |
 | AssemblyGAS | 83,910 | 3,313 | 6,415 | 184 |
 | Yaml | 29,503 | 138 | 586 | 45 |
@@ -48,22 +48,22 @@ x install podman
 
 ## 流行度
 
-- **Star**: 33,494 · **Fork**: 3,506 · **开放 issue**: 11,121 · **贡献者**: 994
+- **Star**: 33,497 · **Fork**: 3,505 · **开放 issue**: 11,121 · **贡献者**: 994
 
 ## 累计统计
 
-- **发布数**: 260 · **已合并 PR**: 13351 · **开放 PR**: 102 · **已关闭 issue**: 10245 · **开放 issue**: 876 · **提交数**: 29184
+- **发布数**: 260 · **已合并 PR**: 13352 · **开放 PR**: 105 · **已关闭 issue**: 10245 · **开放 issue**: 876 · **提交数**: 29186
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 20 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-16 | 26 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-21 | 47 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-12 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 20 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-17 | 26 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-22 | 47 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -79,6 +79,25 @@ x install podman
 | [podman-remote-static-linux_arm64.tar.gz](https://github.com/containers/podman/releases/download/v6.2.1/podman-remote-static-linux_arm64.tar.gz) | 21.2 MiB | `native/linux/arm64` |
 | [shasums](https://github.com/containers/podman/releases/download/v6.2.1/shasums) | 830 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/podman) 上共有 **457** 个发行版报告此项目。**58** 个 ✅ 已是最新上游版本，**254** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `5.8.10` | ⚠️ outdated |
+| Debian 14 | `5.8.10` | ⚠️ outdated |
+| Debian 13 | `5.4.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `5.7.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.9.3` | ⚠️ outdated |
+| Arch | `6.2.1` | ✅ latest |
+| Homebrew | `6.2.1` | ✅ latest |
+| Fedora rawhide | `6.2.1` | ✅ latest |
+| Nix unstable | `6.2.1` | ✅ latest |
+| Void | `6.1.4` | ⚠️ outdated |
+| Alpine edge | `6.2.1` | ✅ latest |
+| openSUSE Tumbleweed | `6.2.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 podman 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `podman` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -88,4 +107,4 @@ podman 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T17:18:44Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:07:22Z._
