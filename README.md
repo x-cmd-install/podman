@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 33,497 · **Forks**: 3,505 · **Open issues**: 11,121 · **Contributors**: 994
+- **Stars**: 33,508 · **Forks**: 3,506 · **Open issues**: 11,125 · **Contributors**: 994
 
 ## Totals (cumulative)
 
-- **Releases**: 260 · **Merged PRs**: 13352 · **Open PRs**: 105 · **Closed issues**: 10245 · **Open issues**: 876 · **Commits**: 29186
+- **Releases**: 260 · **Merged PRs**: 13352 · **Open PRs**: 111 · **Closed issues**: 10245 · **Open issues**: 880 · **Commits**: 29186
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-15 | 20 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-17 | 26 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-22 | 47 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-13 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-16 | 20 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-18 | 26 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-23 | 47 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -79,25 +79,6 @@ Lowest-scoring checks:
 | [podman-remote-static-linux_arm64.tar.gz](https://github.com/containers/podman/releases/download/v6.2.1/podman-remote-static-linux_arm64.tar.gz) | 21.2 MiB | `native/linux/arm64` |
 | [shasums](https://github.com/containers/podman/releases/download/v6.2.1/shasums) | 830 B | `other` |
 
-## Distribution status
-
-Reported by **457** distros on [repology.org](https://repology.org/project/podman). **58** are ✅ on the latest upstream release, **254** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `5.8.10` | ⚠️ outdated |
-| Debian 14 | `5.8.10` | ⚠️ outdated |
-| Debian 13 | `5.4.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.7.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.9.3` | ⚠️ outdated |
-| Arch | `6.2.1` | ✅ latest |
-| Homebrew | `6.2.1` | ✅ latest |
-| Fedora rawhide | `6.2.1` | ✅ latest |
-| Nix unstable | `6.2.1` | ✅ latest |
-| Void | `6.1.4` | ⚠️ outdated |
-| Alpine edge | `6.2.1` | ✅ latest |
-| openSUSE Tumbleweed | `6.2.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for podman lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `podman` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -107,4 +88,4 @@ Install metadata for podman lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:07:21Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:02:10Z._
