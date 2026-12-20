@@ -14,11 +14,11 @@ x install podman
 
 ## Code insight
 
-Total: **2,115,165** lines of code across **8300** files in the top 5 languages.
+Total: **2,115,176** lines of code across **8300** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,759,892 | 332,949 | 220,766 | 8020 |
+| Go | 1,759,903 | 332,950 | 220,768 | 8020 |
 | C | 187,732 | 77,012 | 15,533 | 18 |
 | AssemblyGAS | 86,567 | 3,496 | 6,655 | 190 |
 | Yaml | 29,506 | 139 | 586 | 46 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v6.2.1` (2026-11-24)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 33,543 · **Forks**: 3,511 · **Open issues**: 11,149 · **Contributors**: 997
+- **Stars**: 33,549 · **Forks**: 3,513 · **Open issues**: 11,150 · **Contributors**: 997
 
 ## Totals (cumulative)
 
-- **Releases**: 260 · **Merged PRs**: 13379 · **Open PRs**: 105 · **Closed issues**: 10258 · **Open issues**: 891 · **Commits**: 29247
+- **Releases**: 260 · **Merged PRs**: 13380 · **Open PRs**: 110 · **Closed issues**: 10259 · **Open issues**: 891 · **Commits**: 29249
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-20 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-22 | 20 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-24 | 26 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-29 | 47 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-20 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-23 | 20 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-25 | 26 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-30 | 47 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for podman lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:58:25Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:45:31Z._
